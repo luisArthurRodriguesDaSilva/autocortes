@@ -1,0 +1,8 @@
+nicegui>=2.0.0
+pywebview>=5.0.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+nltk>=3.8.1
+yt-dlp>=2024.10.0
+youtube-transcript-api>=1.0.0
+moviepy>=2.0.0
